@@ -1,0 +1,9 @@
+# Reviewed 2026-11-28. TinyMCE browser API key; client-side by design and domain-restricted by TinyMCE. Not a secret.
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/components/EntryEdi.js:generic-api-key:6
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/components/StoryEdi.js:generic-api-key:5
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/components/TopicComponent.js:generic-api-key:276
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/pages/Home.js:generic-api-key:270
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/pages/Home.js:generic-api-key:306
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/pages/Edi.js:generic-api-key:300
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/pages/Edi.js:generic-api-key:401
+b97fb1fe5cdb66924ddd0ed2827d11ada0f73a2a:src/pages/Edi.js:generic-api-key:440
